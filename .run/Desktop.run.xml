@@ -1,0 +1,15 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Desktop" type="GradleRunConfiguration" factoryName="Gradle">
+    <ExternalSystemSettings>
+      <option name="externalProjectPath" value="$PROJECT_DIR$" />
+      <option name="externalSystemIdString" value="GRADLE" />
+      <option name="taskNames">
+        <list>
+          <option value=":desktopApp:run" />
+        </list>
+      </option>
+    </ExternalSystemSettings>
+    <GradleRunConfigurationDebugAllEnabled>false</GradleRunConfigurationDebugAllEnabled>
+    <method v="2" />
+  </configuration>
+</component>
